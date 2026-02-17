@@ -1,4 +1,4 @@
-#Discord XP Bot
+# Discord XP Bot
 
 A comprehensive Discord bot with an XP/leveling system, administrative controls, and user engagement features.
 
